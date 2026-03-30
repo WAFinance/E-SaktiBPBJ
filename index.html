@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SAKTI PBJ KOTA SURAKARTA</title>
+<meta name="description" content="Sekretariat Daerah Kota Surakarta — Bagian Pengadaan Barang dan Jasa"/>
+<meta property="og:title" content="SAKTI PBJ KOTA SURAKARTA"/>
+<meta property="og:description" content="Sekretariat Daerah Kota Surakarta"/>
+<meta property="og:image" content="https://cdn-sdotid.adg.id/images/92360922-76a8-4e9d-bf12-85ce138eeb58_754x754.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="icon" href="https://microsite.s.id/favicon.ico"/>
+<link rel="apple-touch-icon" href="https://microsite.s.id/apple-touch-icon.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,300&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --navy:      #1a2e3b;
+  --navy-2:    #243444;
+  --gold:      #c8963c;
+  --gold-l:    #e8b86d;
+  --gold-pale: #f5e6c8;
+  --merah:     #b83030;
+  --biru:      #2878b0;
+  --emas:      #c06010;
+  --cream:     #faf6f0;
+  --cream-2:   #f2ebe0;
+  --ink:       #1a1a2e;
+  --ink-2:     #3d3d52;
+  --muted:     #7a7a96;
+  --border:    rgba(26,46,59,0.1);
+  --s-sm:      0 2px 8px rgba(26,46,59,0.08);
+  --s-md:      0 6px 24px rgba(26,46,59,0.12);
+  --s-lg:      0 16px 48px rgba(26,46,59,0.18);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:'Instrument Sans',sans-serif;background:var(--cream);color:var(--ink);min-height:100vh}
+a{text-decoration:none;color:inherit}
+
+/* ══════════════════════════════════
+   MOBILE (default)
+══════════════════════════════════ */
+.mw{max-width:480px;margin:0 auto;padding-bottom:60px}
+
+/* Hero */
+.mh{position:relative;background:var(--navy);overflow:hidden;border-radius:0 0 36px 36px;margin-bottom:22px}
+.mh-img{width:100%;height:150px;object-fit:cover;display:block;opacity:.4;filter:saturate(.5)}
+.mh-grad{position:absolute;inset:0;background:linear-gradient(170deg,rgba(26,46,59,.2) 0%,rgba(26,46,59,.92) 60%,rgba(26,46,59,1) 100%)}
+.mh-tex{position:absolute;top:0;right:0;width:180px;height:180px;opacity:.05;background-image:repeating-conic-gradient(var(--gold-l) 0% 25%,transparent 0% 50%);background-size:20px 20px}
+.mh-body{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;padding:0 20px 28px;margin-top:-60px;text-align:center}
+.mh-av{width:96px;height:96px;border-radius:50%;border:3px solid var(--navy);outline:3px solid var(--gold);outline-offset:3px;object-fit:cover;box-shadow:0 8px 28px rgba(0,0,0,.4);margin-bottom:14px}
+.mh-t{font-family:'Fraunces',serif;font-size:21px;font-weight:600;color:#fff;line-height:1.25;margin-bottom:5px}
+.mh-s{font-size:11.5px;color:rgba(255,255,255,.5);letter-spacing:.06em;text-transform:uppercase}
+.mh-badge{display:inline-flex;align-items:center;gap:5px;margin-top:11px;background:rgba(200,150,60,.18);border:1px solid rgba(200,150,60,.35);border-radius:20px;padding:4px 13px;font-size:10.5px;font-weight:700;color:var(--gold-l);letter-spacing:.06em}
+
+/* App grid */
+.ma{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0 16px;margin-bottom:24px}
+.ma-item{display:flex;flex-direction:column;align-items:center;gap:6px}
+.ma-ic{width:68px;height:68px;border-radius:20px;overflow:hidden;box-shadow:var(--s-md);transition:transform .2s,box-shadow .2s}
+.ma-ic img{width:100%;height:100%;object-fit:cover;display:block}
+.ma-item:hover .ma-ic{transform:translateY(-3px) scale(1.05);box-shadow:var(--s-lg)}
+.ma-lb{font-size:9.5px;font-weight:600;text-align:center;color:var(--ink-2);line-height:1.3}
+
+/* Section */
+.ms{padding:0 16px;margin-bottom:20px}
+.ms-head{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.ms-pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px 5px 8px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+.ms-pill .dot{width:6px;height:6px;border-radius:50%;background:currentColor}
+.ms-line{flex:1;height:1px;background:var(--border)}
+
+.pk{background:rgba(26,46,59,.08);color:var(--navy)}
+.psr{background:rgba(184,48,48,.09);color:var(--merah)}
+.psp{background:rgba(192,96,16,.09);color:var(--emas)}
+.psd{background:rgba(40,120,176,.09);color:var(--biru)}
+
+/* Buttons */
+.mb{display:flex;align-items:center;gap:11px;width:100%;padding:12px 14px;background:#fff;border-radius:14px;box-shadow:var(--s-sm);margin-bottom:7px;transition:transform .18s,box-shadow .18s;position:relative;overflow:hidden}
+.mb::before{content:'';position:absolute;left:0;top:4px;bottom:4px;width:3px;border-radius:0 3px 3px 0;opacity:0;transition:opacity .18s}
+.mb:hover{transform:translateX(4px);box-shadow:var(--s-md)}
+.mb:hover::before{opacity:1}
+.sk .mb::before{background:var(--merah)}
+.ssp .mb::before{background:var(--emas)}
+.ssd .mb::before{background:var(--biru)}
+.mb-ic{width:38px;height:38px;border-radius:10px;overflow:hidden;flex-shrink:0;background:var(--cream-2)}
+.mb-ic img{width:100%;height:100%;object-fit:contain;display:block}
+.mb-lb{font-size:13px;font-weight:600;color:var(--ink);flex:1;line-height:1.3}
+.mb-ar{font-size:16px;opacity:.25;transition:transform .18s,opacity .18s}
+.mb:hover .mb-ar{transform:translateX(3px);opacity:.6}
+
+.mb-s{display:flex;align-items:center;justify-content:space-between;width:100%;padding:13px 16px;background:var(--cream-2);border-radius:14px;font-size:13px;font-weight:700;color:var(--ink);margin-bottom:7px;box-shadow:var(--s-sm);transition:filter .18s,transform .18s}
+.mb-s:hover{filter:brightness(.94);transform:translateY(-1px)}
+.mb-s-ar{opacity:.3}
+
+/* Social */
+.mso{display:flex;justify-content:center;padding:0 16px;margin-bottom:20px}
+.mig{display:flex;align-items:center;gap:8px;padding:10px 24px;border-radius:50px;background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff;font-size:13px;font-weight:700;box-shadow:0 4px 16px rgba(220,39,67,.35);transition:transform .2s,box-shadow .2s}
+.mig:hover{transform:scale(1.05);box-shadow:0 6px 20px rgba(220,39,67,.5)}
+
+/* Maps */
+.mm{margin:0 16px 22px;border-radius:20px;overflow:hidden;box-shadow:var(--s-md)}
+.mm iframe{width:100%;height:210px;border:none;display:block}
+.mm-bar{background:var(--navy);padding:10px 14px;display:flex;align-items:center;gap:7px;color:rgba(255,255,255,.75);font-size:11.5px;font-weight:600}
+
+/* Footer mobile */
+.mf{text-align:center;font-size:11px;color:var(--muted);padding:0 16px;line-height:1.7}
+
+/* ══════════════════════════════════
+   DESKTOP (>= 900px)
+══════════════════════════════════ */
+.dw{display:none}
+
+@media(min-width:900px){
+  body{background:#e6dfd3}
+  .mw{display:none}
+  .dw{display:block;min-height:100vh}
+
+  /* Navbar */
+  .dn{background:var(--navy);height:64px;padding:0 48px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(0,0,0,.25)}
+  .dn-br{display:flex;align-items:center;gap:12px}
+  .dn-logo{width:36px;height:36px;border-radius:10px;object-fit:cover;border:2px solid var(--gold)}
+  .dn-t{font-family:'Fraunces',serif;font-size:15px;font-weight:600;color:#fff;line-height:1.2}
+  .dn-s{font-size:10.5px;color:rgba(255,255,255,.48);letter-spacing:.04em}
+  .dn-links{display:flex;gap:3px}
+  .dn-lk{padding:6px 14px;border-radius:8px;font-size:12.5px;font-weight:600;color:rgba(255,255,255,.6);letter-spacing:.02em;transition:background .18s,color .18s}
+  .dn-lk:hover{background:rgba(255,255,255,.08);color:#fff}
+  .dn-ig{display:flex;align-items:center;gap:7px;padding:7px 17px;border-radius:20px;background:linear-gradient(135deg,#e6683c,#dc2743,#bc1888);color:#fff;font-size:12px;font-weight:700;transition:opacity .18s}
+  .dn-ig:hover{opacity:.86}
+
+  /* Layout */
+  .d-main{display:grid;grid-template-columns:296px 1fr;gap:28px;max-width:1280px;margin:0 auto;padding:32px 40px;align-items:start}
+
+  /* Sidebar */
+  .d-sb{position:sticky;top:88px;display:flex;flex-direction:column;gap:18px}
+
+  /* Profile card */
+  .d-pc{background:var(--navy);border-radius:24px;overflow:hidden;box-shadow:var(--s-lg);position:relative}
+  .d-pc-img{width:100%;height:108px;object-fit:cover;display:block;opacity:.42;filter:saturate(.4)}
+  .d-pc-g{position:absolute;top:0;left:0;right:0;height:108px;background:linear-gradient(180deg,rgba(26,46,59,.1) 0%,rgba(26,46,59,.72) 100%)}
+  .d-pc-tx{position:absolute;top:0;right:0;width:160px;height:108px;opacity:.04;background-image:repeating-conic-gradient(var(--gold-l) 0% 25%,transparent 0% 50%);background-size:16px 16px}
+  .d-pc-b{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 20px 24px;margin-top:-44px}
+  .d-av{width:78px;height:78px;border-radius:50%;border:3px solid var(--navy);outline:3px solid var(--gold);outline-offset:2px;object-fit:cover;box-shadow:0 6px 20px rgba(0,0,0,.4);margin-bottom:12px}
+  .d-pn{font-family:'Fraunces',serif;font-size:17px;font-weight:600;color:#fff;line-height:1.3;margin-bottom:4px}
+  .d-pd{font-size:10.5px;color:rgba(255,255,255,.48);letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px}
+  .d-pb{display:inline-flex;align-items:center;gap:5px;background:rgba(200,150,60,.18);border:1px solid rgba(200,150,60,.3);border-radius:20px;padding:4px 12px;font-size:10px;font-weight:700;color:var(--gold-l);letter-spacing:.06em;text-transform:uppercase}
+
+  /* Apps card */
+  .d-ac{background:#fff;border-radius:22px;padding:18px;box-shadow:var(--s-md)}
+  .d-at{font-size:10.5px;font-weight:700;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:13px}
+  .d-ag{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+  .d-ai{display:flex;flex-direction:column;align-items:center;gap:5px}
+  .d-aic{width:56px;height:56px;border-radius:15px;overflow:hidden;box-shadow:var(--s-sm);transition:transform .2s,box-shadow .2s}
+  .d-aic img{width:100%;height:100%;object-fit:cover;display:block}
+  .d-ai:hover .d-aic{transform:translateY(-2px) scale(1.07);box-shadow:var(--s-md)}
+  .d-ail{font-size:9px;font-weight:600;text-align:center;color:var(--ink-2);line-height:1.3}
+
+  /* Maps sidebar */
+  .d-mc{border-radius:22px;overflow:hidden;box-shadow:var(--s-md)}
+  .d-mc iframe{width:100%;height:200px;border:none;display:block}
+  .d-mb{background:var(--navy);padding:10px 14px;display:flex;align-items:center;gap:6px;color:rgba(255,255,255,.72);font-size:11px;font-weight:600}
+
+  /* Content */
+  .d-ct{display:flex;flex-direction:column;gap:22px}
+
+  /* Hero banner */
+  .d-hb{border-radius:24px;overflow:hidden;position:relative;box-shadow:var(--s-lg);height:216px}
+  .d-hb img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.7) brightness(.55)}
+  .d-ho{position:absolute;inset:0;background:linear-gradient(105deg,rgba(26,46,59,.94) 0%,rgba(26,46,59,.52) 55%,transparent 100%);display:flex;flex-direction:column;justify-content:center;padding:36px 40px}
+  .d-htag{font-size:10.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-l);margin-bottom:8px}
+  .d-hh{font-family:'Fraunces',serif;font-size:30px;font-weight:700;color:#fff;line-height:1.15;max-width:380px;margin-bottom:10px}
+  .d-hp{font-size:13px;color:rgba(255,255,255,.58);max-width:320px}
+
+  /* Section card */
+  .d-sc{background:#fff;border-radius:22px;overflow:hidden;box-shadow:var(--s-md)}
+  .d-sh{padding:16px 22px 13px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--border)}
+  .d-si{width:33px;height:33px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0}
+  .d-st{font-family:'Fraunces',serif;font-size:16px;font-weight:600;letter-spacing:.01em}
+  .d-scnt{margin-left:auto;font-size:10.5px;font-weight:700;color:var(--muted);background:var(--cream-2);padding:3px 10px;border-radius:20px}
+  .d-sb2{padding:14px 18px 18px}
+
+  /* color per section */
+  .ck .d-si{background:rgba(26,46,59,.08);color:var(--navy)}
+  .ck .d-st{color:var(--navy)}
+  .csr .d-si{background:rgba(184,48,48,.09);color:var(--merah)}
+  .csr .d-st{color:var(--merah)}
+  .csp .d-si{background:rgba(192,96,16,.09);color:var(--emas)}
+  .csp .d-st{color:var(--emas)}
+  .csd .d-si{background:rgba(40,120,176,.09);color:var(--biru)}
+  .csd .d-st{color:var(--biru)}
+
+  /* Link rows */
+  .d-lr{display:flex;align-items:center;gap:12px;padding:10px 10px;border-radius:10px;transition:background .15s,transform .15s;margin-bottom:2px}
+  .d-lr:hover{background:var(--cream);transform:translateX(3px)}
+  .d-lr:last-child{margin-bottom:0}
+  .d-lic{width:36px;height:36px;border-radius:9px;overflow:hidden;flex-shrink:0;background:var(--cream-2)}
+  .d-lic img{width:100%;height:100%;object-fit:contain;display:block}
+  .d-lt{font-size:13.5px;font-weight:600;color:var(--ink);flex:1;line-height:1.3}
+  .d-lch{font-size:10px;font-weight:700;padding:3px 9px;border-radius:12px;letter-spacing:.04em;flex-shrink:0}
+  .ck  .d-lch{background:rgba(26,46,59,.07);color:var(--navy)}
+  .csr .d-lch{background:rgba(184,48,48,.08);color:var(--merah)}
+  .csp .d-lch{background:rgba(192,96,16,.08);color:var(--emas)}
+  .csd .d-lch{background:rgba(40,120,176,.08);color:var(--biru)}
+  .d-la{font-size:15px;color:var(--muted);opacity:.38;transition:transform .15s,opacity .15s}
+  .d-lr:hover .d-la{transform:translateX(3px);opacity:.75}
+
+  /* Simple 3-col grid */
+  .d-sg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .d-sbt{display:block;padding:13px 10px;background:var(--cream-2);border-radius:10px;text-align:center;font-size:13px;font-weight:700;color:var(--ink);box-shadow:var(--s-sm);transition:filter .18s,transform .18s,box-shadow .18s}
+  .d-sbt:hover{filter:brightness(.92);transform:translateY(-2px);box-shadow:var(--s-md)}
+
+  /* Footer */
+  .d-ft{max-width:1280px;margin:0 auto;padding:18px 40px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(26,46,59,.08);font-size:11.5px;color:var(--muted)}
+}
+
+/* Animations */
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.an{animation:fadeUp .5s cubic-bezier(.22,.68,0,1.18) both}
+.d1{animation-delay:.06s}.d2{animation-delay:.12s}.d3{animation-delay:.18s}
+.d4{animation-delay:.24s}.d5{animation-delay:.30s}.d6{animation-delay:.36s}
+.d7{animation-delay:.42s}.d8{animation-delay:.48s}
+</style>
+</head>
+<body>
+
+<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓ MOBILE ▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
+<div class="mw">
+
+  <div class="mh an">
+    <img class="mh-img" src="https://cdn-sdotid.adg.id/images/2c315be0-f4dc-4bcc-829a-63621773d666_980x383.png" alt="Banner" onerror="this.style.minHeight='150px'"/>
+    <div class="mh-grad"></div><div class="mh-tex"></div>
+    <div class="mh-body">
+      <img class="mh-av" src="https://cdn-sdotid.adg.id/images/92360922-76a8-4e9d-bf12-85ce138eeb58_754x754.png" alt="Logo BPBJ"/>
+      <h1 class="mh-t">Bagian Pengadaan<br/>Barang dan Jasa</h1>
+      <p class="mh-s">Sekretariat Daerah Kota Surakarta</p>
+      <span class="mh-badge">⚡ SAKTI PBJ</span>
+    </div>
+  </div>
+
+  <!-- App Icons -->
+  <div class="ma an d1">
+    <a class="ma-item" href="https://sirup.inaproc.id/" target="_blank" rel="noopener"><div class="ma-ic"><img src="https://cdn-sdotid.adg.id/images/997ffdbf-7ab7-4c15-8efc-07defb393fbe_980x970.png" alt=""/></div><span class="ma-lb">SIRUP</span></a>
+    <a class="ma-item" href="https://sidalang.surakarta.go.id/" target="_blank" rel="noopener"><div class="ma-ic"><img src="https://cdn-sdotid.adg.id/images/511ce50f-3fe3-4296-9f72-a610342c0626_980x968.png" alt=""/></div><span class="ma-lb">SI DALANG</span></a>
+    <a class="ma-item" href="https://sikap.inaproc.id/" target="_blank" rel="noopener"><div class="ma-ic"><img src="https://cdn-sdotid.adg.id/images/4d324571-c7ee-4061-a858-48a7f43b8502_980x980.png" alt=""/></div><span class="ma-lb">SIKAP</span></a>
+    <a class="ma-item" href="https://daftar-akun.inaproc.id/" target="_blank" rel="noopener"><div class="ma-ic"><img src="https://cdn-sdotid.adg.id/images/3ad34e6f-964e-4b8c-ae26-1b83a07dbb4b_980x960.png" alt=""/></div><span class="ma-lb">Daftar Akun</span></a>
+    <a class="ma-item" href="https://spse.inaproc.id/surakarta" target="_blank" rel="noopener"><div class="ma-ic"><img src="https://cdn-sdotid.adg.id/images/4154a7e5-ee12-4656-9953-348763e9209d_980x971.png" alt=""/></div><span class="ma-lb">SPSE</span></a>
+    <a class="ma-item" href="https://katalog.inaproc.id/" target="_blank" rel="noopener"><div class="ma-ic"><img src="https://cdn-sdotid.adg.id/images/ee9fe0b9-9a47-4483-884d-e5e0da33fb91_980x974.png" alt=""/></div><span class="ma-lb">Katalog</span></a>
+  </div>
+
+  <!-- KEBIJAKAN -->
+  <div class="ms an d2">
+    <div class="ms-head"><span class="ms-pill pk"><span class="dot"></span>Kebijakan</span><span class="ms-line"></span></div>
+    <a class="mb-s" href="https://drive.google.com/drive/folders/1r9WTrBhXg2oYIsx3AVjgE2iJsnRF5Kxg?usp=drive_link" target="_blank" rel="noopener"><span>📄 Peraturan</span><span class="mb-s-ar">›</span></a>
+    <a class="mb-s" href="https://drive.google.com/drive/folders/11k69n6ZGX2qa7UseEp42PdZn8ZMBCmSS?usp=drive_link" target="_blank" rel="noopener"><span>📋 Surat Edaran</span><span class="mb-s-ar">›</span></a>
+    <a class="mb-s" href="https://s.id/PERWALI_SHS_SURAKARTA" target="_blank" rel="noopener"><span>💰 Standar Satuan Harga</span><span class="mb-s-ar">›</span></a>
+  </div>
+
+  <!-- SIRUP -->
+  <div class="ms sk an d2">
+    <div class="ms-head"><span class="ms-pill psr"><span class="dot"></span>SIRUP</span><span class="ms-line"></span></div>
+    <a class="mb" href="https://drive.google.com/file/d/1cNM_xUD0A_VaFZyars2vqwfPob8k5K-R/view?usp=drive_link" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/df51dda6-bbc6-42c9-9a2c-a639b7cf4271_754x754.webp.jpeg" alt=""/></div><span class="mb-lb">Panduan SIRUP</span><span class="mb-ar">›</span></a>
+    <a class="mb" href="https://drive.google.com/file/d/1PZYEh8utRCdmXyxO_cIoajbSQbJT2Ome/view?usp=drive_link" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/df98fee7-c8ca-4c82-9e4d-eb0f967b0de6_768x768.webp.jpeg" alt=""/></div><span class="mb-lb">Pengelompokan Jenis Belanja SIRUP</span><span class="mb-ar">›</span></a>
+  </div>
+
+  <!-- KATALOG V6 -->
+  <div class="ms sk an d3">
+    <div class="ms-head"><span class="ms-pill psr"><span class="dot"></span>Katalog V6</span><span class="ms-line"></span></div>
+    <a class="mb" href="https://drive.google.com/file/d/168BAq5Tw4o52IsuCzR9LLgNkKIL24GKu/view?usp=drive_link" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/e7c55b47-f24f-43f5-83df-f79c361e4969_771x771.png" alt=""/></div><span class="mb-lb">Syarat Pendaftaran Akun</span><span class="mb-ar">›</span></a>
+    <a class="mb" href="https://drive.google.com/drive/folders/102ltU4iX3QLopNBxYR4PTDJqupV2fkXA" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/dbd01432-251d-4b57-8708-99ce265005fd_716x717.png" alt=""/></div><span class="mb-lb">Panduan Praktis Inaproc by LKPP</span><span class="mb-ar">›</span></a>
+    <a class="mb" href="https://s.id/daftarepurchasing" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/1c80d864-1eab-4a2a-866a-433471c6953a_733x733.png" alt=""/></div><span class="mb-lb">Pengajuan E-Purchasing</span><span class="mb-ar">›</span></a>
+    <a class="mb" href="https://drive.google.com/drive/folders/1SQ4CUEIaLplOwxpDdfnpqmVghs-oxvx7?usp=sharing" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/dd02bc72-4017-46f6-a537-2743eaecc6a3_768x768.webp.jpeg" alt=""/></div><span class="mb-lb">Dokumen Persiapan E-Purchasing</span><span class="mb-ar">›</span></a>
+    <a class="mb" href="https://s.id/konsolidasikertashvs" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/906f5502-fb31-4f0c-801b-b2cd5723e08c_742x743.png" alt=""/></div><span class="mb-lb">Daftar produk konsolidasi kertas HVS Kota Surakarta</span><span class="mb-ar">›</span></a>
+    <a class="mb" href="http://bit.ly/pembayarandiluarsistem" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/0ba3555c-ceff-453c-8153-7ff20afb31ba_731x732.png" alt=""/></div><span class="mb-lb">Panduan pembayaran diluar sistem</span><span class="mb-ar">›</span></a>
+    <a class="mb" href="https://youtube.com/playlist?list=PLwwehenNz5FICyIx1W53pEOE48_rMVDh8&si=zmm5SygsivQrY58L" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/7970ae97-4ded-4913-ae09-7500caecfb70_314x314.png" alt=""/></div><span class="mb-lb">Video Panduan Mini Kompetisi</span><span class="mb-ar">›</span></a>
+    <a class="mb" href="https://youtube.com/playlist?list=PLwwehenNz5FLqXLTanaonFfFlU9fY74hH&si=tLZRiDdehPi2GZtM" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/a9733b77-2eac-4ae0-a132-0b3f5cafd86a_321x321.png" alt=""/></div><span class="mb-lb">Video Panduan Pendaftaran Akun sd Pembayaran</span><span class="mb-ar">›</span></a>
+    <a class="mb" href="https://bantuan.inaproc.id" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/de8e408f-2419-4053-b67a-99d7374a244b_371x371.png" alt=""/></div><span class="mb-lb">Pusat Bantuan</span><span class="mb-ar">›</span></a>
+  </div>
+
+  <!-- SPSE -->
+  <div class="ms ssp an d4">
+    <div class="ms-head"><span class="ms-pill psp"><span class="dot"></span>SPSE</span><span class="ms-line"></span></div>
+    <a class="mb" href="https://drive.google.com/file/d/1H5bvbwgM2B-75_6njhuDxuQaH6QT6B7R/view?usp=drive_link" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/2b7a6fc8-c596-4594-a675-ef7d5e6f91f2_980x980.webp.jpeg" alt=""/></div><span class="mb-lb">Panduan Pencatatan Non Tender</span><span class="mb-ar">›</span></a>
+    <a class="mb" href="https://drive.google.com/file/d/1KBEzxJhjmyL7Lm7IIMsMl3Q_RmRo4yft/view?usp=drive_link" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/23dd2195-fd74-4659-aeba-ab2a0215f325_980x980.webp.jpeg" alt=""/></div><span class="mb-lb">Panduan Pencatatan Swakelola</span><span class="mb-ar">›</span></a>
+  </div>
+
+  <!-- SI DALANG -->
+  <div class="ms ssd an d4">
+    <div class="ms-head"><span class="ms-pill psd"><span class="dot"></span>SI DALANG</span><span class="ms-line"></span></div>
+    <a class="mb" href="https://drive.google.com/file/d/1Dc4U2awNI-HPwqv3B6LFQ8qa1Hz_Xgc1/view?usp=drive_link" target="_blank" rel="noopener"><div class="mb-ic"><img src="https://cdn-sdotid.adg.id/images/fb44ef25-3f30-45b0-acb6-d037f5c11a2e_768x768.webp.jpeg" alt=""/></div><span class="mb-lb">Alur Pembuatan Paket Tender/Seleksi</span><span class="mb-ar">›</span></a>
+  </div>
+
+  <!-- Social -->
+  <div class="mso an d5">
+    <a class="mig" href="https://www.instagram.com/bpbjsurakarta?igsh=MXd1MWVoM2luYjhvMg==" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      @bpbjsurakarta
+    </a>
+  </div>
+
+  <!-- Maps -->
+  <div class="mm an d5">
+    <iframe src="https://maps.google.com/maps?q=Bagian+Pengadaan+Barang+dan+Jasa+Kota+Surakarta&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Lokasi"></iframe>
+    <div class="mm-bar"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Bagian PBJ Kota Surakarta</div>
+  </div>
+
+  <div class="mf an d6"><p>© 2026 Bagian Pengadaan Barang dan Jasa</p><p>Sekretariat Daerah Kota Surakarta</p></div>
+</div>
+
+
+<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓ DESKTOP ▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
+<div class="dw">
+
+  <!-- Navbar -->
+  <nav class="dn an">
+    <div class="dn-br">
+      <img class="dn-logo" src="https://cdn-sdotid.adg.id/images/92360922-76a8-4e9d-bf12-85ce138eeb58_754x754.png" alt="Logo"/>
+      <div><div class="dn-t">SAKTI PBJ Kota Surakarta</div><div class="dn-s">Bagian Pengadaan Barang &amp; Jasa</div></div>
+    </div>
+    <div class="dn-links">
+      <a class="dn-lk" href="#dk">Kebijakan</a>
+      <a class="dn-lk" href="#dsr">SIRUP</a>
+      <a class="dn-lk" href="#dkt">Katalog</a>
+      <a class="dn-lk" href="#dsp">SPSE</a>
+      <a class="dn-lk" href="#dsd">SI DALANG</a>
+    </div>
+    <a class="dn-ig" href="https://www.instagram.com/bpbjsurakarta?igsh=MXd1MWVoM2luYjhvMg==" target="_blank" rel="noopener">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      Instagram
+    </a>
+  </nav>
+
+  <div class="d-main">
+
+    <!-- SIDEBAR -->
+    <aside class="d-sb">
+      <div class="d-pc an d1">
+        <img class="d-pc-img" src="https://cdn-sdotid.adg.id/images/2c315be0-f4dc-4bcc-829a-63621773d666_980x383.png" alt="Banner"/>
+        <div class="d-pc-g"></div><div class="d-pc-tx"></div>
+        <div class="d-pc-b">
+          <img class="d-av" src="https://cdn-sdotid.adg.id/images/92360922-76a8-4e9d-bf12-85ce138eeb58_754x754.png" alt="Logo"/>
+          <div class="d-pn">Bagian Pengadaan<br/>Barang dan Jasa</div>
+          <div class="d-pd">Sekretariat Daerah Kota Surakarta</div>
+          <span class="d-pb">⚡ SAKTI PBJ</span>
+        </div>
+      </div>
+
+      <div class="d-ac an d2">
+        <div class="d-at">Sistem Terintegrasi</div>
+        <div class="d-ag">
+          <a class="d-ai" href="https://sirup.inaproc.id/" target="_blank" rel="noopener"><div class="d-aic"><img src="https://cdn-sdotid.adg.id/images/997ffdbf-7ab7-4c15-8efc-07defb393fbe_980x970.png" alt=""/></div><span class="d-ail">SIRUP</span></a>
+          <a class="d-ai" href="https://sidalang.surakarta.go.id/" target="_blank" rel="noopener"><div class="d-aic"><img src="https://cdn-sdotid.adg.id/images/511ce50f-3fe3-4296-9f72-a610342c0626_980x968.png" alt=""/></div><span class="d-ail">SI DALANG</span></a>
+          <a class="d-ai" href="https://sikap.inaproc.id/" target="_blank" rel="noopener"><div class="d-aic"><img src="https://cdn-sdotid.adg.id/images/4d324571-c7ee-4061-a858-48a7f43b8502_980x980.png" alt=""/></div><span class="d-ail">SIKAP</span></a>
+          <a class="d-ai" href="https://daftar-akun.inaproc.id/" target="_blank" rel="noopener"><div class="d-aic"><img src="https://cdn-sdotid.adg.id/images/3ad34e6f-964e-4b8c-ae26-1b83a07dbb4b_980x960.png" alt=""/></div><span class="d-ail">Daftar Akun</span></a>
+          <a class="d-ai" href="https://spse.inaproc.id/surakarta" target="_blank" rel="noopener"><div class="d-aic"><img src="https://cdn-sdotid.adg.id/images/4154a7e5-ee12-4656-9953-348763e9209d_980x971.png" alt=""/></div><span class="d-ail">SPSE</span></a>
+          <a class="d-ai" href="https://katalog.inaproc.id/" target="_blank" rel="noopener"><div class="d-aic"><img src="https://cdn-sdotid.adg.id/images/ee9fe0b9-9a47-4483-884d-e5e0da33fb91_980x974.png" alt=""/></div><span class="d-ail">Katalog</span></a>
+        </div>
+      </div>
+
+      <div class="d-mc an d3">
+        <iframe src="https://maps.google.com/maps?q=Bagian+Pengadaan+Barang+dan+Jasa+Kota+Surakarta&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Lokasi"></iframe>
+        <div class="d-mb"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Bagian PBJ Kota Surakarta</div>
+      </div>
+    </aside>
+
+    <!-- CONTENT -->
+    <div class="d-ct">
+
+      <!-- Hero -->
+      <div class="d-hb an d1">
+        <img src="https://cdn-sdotid.adg.id/images/2c315be0-f4dc-4bcc-829a-63621773d666_980x383.png" alt="Banner"/>
+        <div class="d-ho">
+          <div class="d-htag">Sekretariat Daerah Kota Surakarta</div>
+          <h1 class="d-hh">Portal Pengadaan<br/>Barang &amp; Jasa</h1>
+          <p class="d-hp">Layanan informasi, panduan, dan akses sistem pengadaan pemerintah Kota Surakarta</p>
+        </div>
+      </div>
+
+      <!-- KEBIJAKAN -->
+      <div class="d-sc ck an d2" id="dk">
+        <div class="d-sh"><div class="d-si">📜</div><span class="d-st">Kebijakan</span><span class="d-scnt">3 dokumen</span></div>
+        <div class="d-sb2">
+          <div class="d-sg">
+            <a class="d-sbt" href="https://drive.google.com/drive/folders/1r9WTrBhXg2oYIsx3AVjgE2iJsnRF5Kxg?usp=drive_link" target="_blank" rel="noopener">📄 Peraturan</a>
+            <a class="d-sbt" href="https://drive.google.com/drive/folders/11k69n6ZGX2qa7UseEp42PdZn8ZMBCmSS?usp=drive_link" target="_blank" rel="noopener">📋 Surat Edaran</a>
+            <a class="d-sbt" href="https://s.id/PERWALI_SHS_SURAKARTA" target="_blank" rel="noopener">💰 Standar Satuan Harga</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIRUP -->
+      <div class="d-sc csr an d3" id="dsr">
+        <div class="d-sh"><div class="d-si">📊</div><span class="d-st">SIRUP</span><span class="d-scnt">2 panduan</span></div>
+        <div class="d-sb2">
+          <a class="d-lr" href="https://drive.google.com/file/d/1cNM_xUD0A_VaFZyars2vqwfPob8k5K-R/view?usp=drive_link" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/df51dda6-bbc6-42c9-9a2c-a639b7cf4271_754x754.webp.jpeg" alt=""/></div><span class="d-lt">Panduan SIRUP</span><span class="d-lch">PDF</span><span class="d-la">›</span></a>
+          <a class="d-lr" href="https://drive.google.com/file/d/1PZYEh8utRCdmXyxO_cIoajbSQbJT2Ome/view?usp=drive_link" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/df98fee7-c8ca-4c82-9e4d-eb0f967b0de6_768x768.webp.jpeg" alt=""/></div><span class="d-lt">Pengelompokan Jenis Belanja SIRUP</span><span class="d-lch">PDF</span><span class="d-la">›</span></a>
+        </div>
+      </div>
+
+      <!-- KATALOG V6 -->
+      <div class="d-sc csr an d3" id="dkt">
+        <div class="d-sh"><div class="d-si">🛒</div><span class="d-st">Katalog V6</span><span class="d-scnt">9 sumber daya</span></div>
+        <div class="d-sb2">
+          <a class="d-lr" href="https://drive.google.com/file/d/168BAq5Tw4o52IsuCzR9LLgNkKIL24GKu/view?usp=drive_link" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/e7c55b47-f24f-43f5-83df-f79c361e4969_771x771.png" alt=""/></div><span class="d-lt">Syarat Pendaftaran Akun</span><span class="d-lch">Panduan</span><span class="d-la">›</span></a>
+          <a class="d-lr" href="https://drive.google.com/drive/folders/102ltU4iX3QLopNBxYR4PTDJqupV2fkXA" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/dbd01432-251d-4b57-8708-99ce265005fd_716x717.png" alt=""/></div><span class="d-lt">Panduan Praktis Inaproc by LKPP</span><span class="d-lch">Drive</span><span class="d-la">›</span></a>
+          <a class="d-lr" href="https://s.id/daftarepurchasing" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/1c80d864-1eab-4a2a-866a-433471c6953a_733x733.png" alt=""/></div><span class="d-lt">Pengajuan E-Purchasing</span><span class="d-lch">Form</span><span class="d-la">›</span></a>
+          <a class="d-lr" href="https://drive.google.com/drive/folders/1SQ4CUEIaLplOwxpDdfnpqmVghs-oxvx7?usp=sharing" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/dd02bc72-4017-46f6-a537-2743eaecc6a3_768x768.webp.jpeg" alt=""/></div><span class="d-lt">Dokumen Persiapan E-Purchasing</span><span class="d-lch">Drive</span><span class="d-la">›</span></a>
+          <a class="d-lr" href="https://s.id/konsolidasikertashvs" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/906f5502-fb31-4f0c-801b-b2cd5723e08c_742x743.png" alt=""/></div><span class="d-lt">Daftar produk konsolidasi kertas HVS Kota Surakarta</span><span class="d-lch">Daftar</span><span class="d-la">›</span></a>
+          <a class="d-lr" href="http://bit.ly/pembayarandiluarsistem" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/0ba3555c-ceff-453c-8153-7ff20afb31ba_731x732.png" alt=""/></div><span class="d-lt">Panduan pembayaran diluar sistem</span><span class="d-lch">Panduan</span><span class="d-la">›</span></a>
+          <a class="d-lr" href="https://youtube.com/playlist?list=PLwwehenNz5FICyIx1W53pEOE48_rMVDh8&si=zmm5SygsivQrY58L" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/7970ae97-4ded-4913-ae09-7500caecfb70_314x314.png" alt=""/></div><span class="d-lt">Video Panduan Mini Kompetisi</span><span class="d-lch">Video</span><span class="d-la">›</span></a>
+          <a class="d-lr" href="https://youtube.com/playlist?list=PLwwehenNz5FLqXLTanaonFfFlU9fY74hH&si=tLZRiDdehPi2GZtM" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/a9733b77-2eac-4ae0-a132-0b3f5cafd86a_321x321.png" alt=""/></div><span class="d-lt">Video Panduan Pendaftaran Akun sd Pembayaran</span><span class="d-lch">Video</span><span class="d-la">›</span></a>
+          <a class="d-lr" href="https://bantuan.inaproc.id" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/de8e408f-2419-4053-b67a-99d7374a244b_371x371.png" alt=""/></div><span class="d-lt">Pusat Bantuan</span><span class="d-lch">Bantuan</span><span class="d-la">›</span></a>
+        </div>
+      </div>
+
+      <!-- SPSE -->
+      <div class="d-sc csp an d4" id="dsp">
+        <div class="d-sh"><div class="d-si">📝</div><span class="d-st">SPSE</span><span class="d-scnt">2 panduan</span></div>
+        <div class="d-sb2">
+          <a class="d-lr" href="https://drive.google.com/file/d/1H5bvbwgM2B-75_6njhuDxuQaH6QT6B7R/view?usp=drive_link" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/2b7a6fc8-c596-4594-a675-ef7d5e6f91f2_980x980.webp.jpeg" alt=""/></div><span class="d-lt">Panduan Pencatatan Non Tender</span><span class="d-lch">PDF</span><span class="d-la">›</span></a>
+          <a class="d-lr" href="https://drive.google.com/file/d/1KBEzxJhjmyL7Lm7IIMsMl3Q_RmRo4yft/view?usp=drive_link" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/23dd2195-fd74-4659-aeba-ab2a0215f325_980x980.webp.jpeg" alt=""/></div><span class="d-lt">Panduan Pencatatan Swakelola</span><span class="d-lch">PDF</span><span class="d-la">›</span></a>
+        </div>
+      </div>
+
+      <!-- SI DALANG -->
+      <div class="d-sc csd an d4" id="dsd">
+        <div class="d-sh"><div class="d-si">🔗</div><span class="d-st">SI DALANG</span><span class="d-scnt">1 panduan</span></div>
+        <div class="d-sb2">
+          <a class="d-lr" href="https://drive.google.com/file/d/1Dc4U2awNI-HPwqv3B6LFQ8qa1Hz_Xgc1/view?usp=drive_link" target="_blank" rel="noopener"><div class="d-lic"><img src="https://cdn-sdotid.adg.id/images/fb44ef25-3f30-45b0-acb6-d037f5c11a2e_768x768.webp.jpeg" alt=""/></div><span class="d-lt">Alur Pembuatan Paket Tender/Seleksi</span><span class="d-lch">Alur</span><span class="d-la">›</span></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="d-ft an d8">
+    <span>© 2026 Bagian Pengadaan Barang dan Jasa — Sekretariat Daerah Kota Surakarta</span>
+    <span style="font-weight:700;color:var(--gold)">SAKTI PBJ</span>
+  </footer>
+</div>
+
+</body>
+</html>
